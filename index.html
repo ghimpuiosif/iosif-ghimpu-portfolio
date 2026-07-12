@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iosif Ghimpu — Builds at drafting speed</title>
+  <meta name="description" content="Iosif Ghimpu — independent developer, Galați RO. Custom-coded websites with real 3D, shipped in days. Faster than the builders, precise to the pixel." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23E8490F'/%3E%3Cpath d='M8 16h16M16 8v16' stroke='%23EDE8DF' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='6.5' fill='none' stroke='%23EDE8DF' stroke-width='2.5'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- ══════════════ LOADER ══════════════ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__row mono">
+        <span>GHIMPU IOSIF — PERSONAL SITE</span>
+        <span id="loaderPct">000</span>
+      </div>
+      <div class="loader__track"><div class="loader__bar" id="loaderBar"></div></div>
+      <div class="loader__row mono dim">
+        <span>PLOTTING SHEET 01 / 06</span>
+        <span>SCALE 1:1</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ FIXED CHROME ══════════════ -->
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="grid-layer" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="frame frame--top mono" aria-hidden="true"></div>
+  <div class="frame frame--left mono" aria-hidden="true"></div>
+  <div class="cropmark cropmark--tl" aria-hidden="true"></div>
+  <div class="cropmark cropmark--tr" aria-hidden="true"></div>
+  <div class="cropmark cropmark--bl" aria-hidden="true"></div>
+  <div class="cropmark cropmark--br" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="topbar__id mono" href="#top" data-hover>G.I.N. — DEVELOPER</a>
+    <div class="topbar__sheet mono" id="sheetIndicator">SHT 01 / 06</div>
+    <a class="topbar__cta mono" href="mailto:ghimpuiosif@gmail.com" data-hover>COMMISSION&nbsp;→</a>
+  </header>
+
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor__ring"></div>
+    <div class="cursor__dot"></div>
+    <div class="cursor__coords mono" id="cursorCoords">X 0000 · Y 0000</div>
+  </div>
+
+  <!-- ══════════════ SHEETS ══════════════ -->
+  <main id="top">
+
+    <!-- SHT 01 · HERO -->
+    <section class="sheet hero" id="hero" data-sheet="SHT 01 / 06">
+      <div class="hero__inner">
+        <p class="hero__kicker mono reveal-line"><span>FIG. 01 — THE DEVELOPER · GALAȚI, ROMANIA · 45.43°N 28.03°E</span></p>
+        <h1 class="hero__title" aria-label="Iosif Ghimpu">
+          <span class="hero__row"><span class="hero__word">IOSIF</span></span>
+          <span class="hero__row hero__row--indent"><span class="hero__word">GHIMPU<em class="hero__accent">.</em></span></span>
+        </h1>
+        <div class="hero__foot">
+          <p class="hero__sub">Custom-coded websites with real 3D and AI in the loop —
+            shipped in <strong>days, not months</strong>, precise to the pixel.</p>
+          <div class="hero__stamp mono" id="heroStamp">
+            <span>OPEN FOR<br/>COMMISSIONS</span>
+            <span class="hero__stamp-sub">UPWORK · 2026</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__annot hero__annot--fig mono" aria-hidden="true">FIG. 01a<br/><span class="dim">SUBJECT, 20,000 PTS</span></div>
+      <div class="hero__annot hero__annot--dim mono" aria-hidden="true">Ø CURSOR = REPULSION FIELD</div>
+      <div class="hero__scroll mono" id="scrollCue"><span class="hero__scroll-line"></span>SCROLL TO REVIEW DRAWINGS</div>
+    </section>
+
+    <!-- SHT 02 · THE LEDGER -->
+    <section class="sheet ledger" id="ledger" data-sheet="SHT 02 / 06">
+      <div class="sheet__head">
+        <p class="label mono">SHT 02 · THE LEDGER</p>
+        <h2 class="ledger__title"><span class="clipline">SHIPPED,</span> <span class="clipline">NOT PROMISED.</span></h2>
+        <p class="sheet__lede">This February: four briefs, four industries, four production sites —
+          every one custom, responsive, with real 3D. The slowest took a week.
+          The fastest took two days.</p>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat__num"><span class="count" data-count="4">0</span></div>
+          <div class="stat__label mono">SITES SHIPPED<br/>IN ONE SPRINT</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span class="count" data-count="48">0</span><span class="stat__unit">h</span></div>
+          <div class="stat__label mono">FASTEST BUILD,<br/>BRIEF TO LIVE</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span class="count" data-count="10">0</span></div>
+          <div class="stat__label mono">DAYS FOR THE<br/>WHOLE LEDGER</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span class="count" data-count="100">0</span><span class="stat__unit">%</span></div>
+          <div class="stat__label mono">CUSTOM. ZERO<br/>TEMPLATE DEBT</div>
+        </div>
+      </div>
+
+      <div class="ledger__rows">
+        <a class="row" href="https://reggdany.ro/" target="_blank" rel="noopener" data-hover>
+          <span class="row__idx mono">01</span>
+          <span class="row__name">REGGDANY</span>
+          <span class="row__meta mono">CONSTRUCTION</span>
+          <span class="row__time mono"><b>48 HOURS</b></span>
+          <span class="row__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="row" href="https://opteamconstruct.ro/" target="_blank" rel="noopener" data-hover>
+          <span class="row__idx mono">02</span>
+          <span class="row__name">OPTEAM CONSTRUCT</span>
+          <span class="row__meta mono">CONSTRUCTION</span>
+          <span class="row__time mono"><b>7 DAYS</b></span>
+          <span class="row__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="row" href="https://contabilitateaac.ro/" target="_blank" rel="noopener" data-hover>
+          <span class="row__idx mono">03</span>
+          <span class="row__name">AAC AMARGAL</span>
+          <span class="row__meta mono">ACCOUNTING</span>
+          <span class="row__time mono"><b>7 DAYS</b></span>
+          <span class="row__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="row" href="https://preventcargo.ro/" target="_blank" rel="noopener" data-hover>
+          <span class="row__idx mono">04</span>
+          <span class="row__name">PREVENT CARGO</span>
+          <span class="row__meta mono">FREIGHT &amp; LOGISTICS</span>
+          <span class="row__time mono"><b>7 DAYS</b></span>
+          <span class="row__arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <p class="ledger__note mono dim">ALL FOUR LIVE. CLICK ANY ROW FOR THE SITE INSPECTION.</p>
+    </section>
+
+    <!-- SHT 03 · NIGHT SHIFT (dark zone) -->
+    <section class="sheet night" id="night" data-sheet="SHT 03 / 06">
+      <div class="night__inner">
+        <div class="night__text">
+          <p class="label mono">SHT 03 · CASE FILE — UPWORK Nº1</p>
+          <h2 class="night__title">FROM A<br/>PHOTOGRAPH<br/>TO A BUILDING.</h2>
+          <div class="night__body">
+            <p>My first Upwork contract: rebuild <em>documentarchitects.com</em> from a photo
+              reference, inside a cornerstone page builder. No source files, no design
+              system — just pixels to study and a deadline. I matched it, section by section,
+              until the client couldn't tell the drawing from the photograph.</p>
+            <p>Here's the part that matters: <strong>I can drive any builder you hand me.
+              I just don't stop where builders stop.</strong> When the platform runs out of
+              road, I write the code myself — and that's where the interesting work begins.</p>
+          </div>
+        </div>
+        <div class="night__scene" aria-hidden="true">
+          <div class="night__annot night__annot--a mono">FIG. 03a — STRUCTURE, WIREFRAME<br/><span class="dim2">DRAWN BY SCROLL POSITION</span></div>
+          <div class="night__annot night__annot--b mono">REV A · NIGHT SHIFT</div>
+        </div>
+      </div>
+      <div class="night__pivot">
+        <p class="night__pivot-line">BUILDERS TOP OUT.<br/><span class="stroke">CODE DOESN'T.</span></p>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marqueeTrack">
+        <span>DESIGN — CODE — SHIP — REPEAT&nbsp;—&nbsp;</span><span>DESIGN — CODE — SHIP — REPEAT&nbsp;—&nbsp;</span>
+      </div>
+    </section>
+
+    <!-- SHT 04 · METHOD -->
+    <section class="sheet method" id="method" data-sheet="SHT 04 / 06">
+      <div class="sheet__head sheet__head--right">
+        <p class="label mono">SHT 04 · METHOD</p>
+        <h2 class="method__title">AI AT DRAFTING SPEED.<br/>A HUMAN AT THE PEN.</h2>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step__num" aria-hidden="true">01</span>
+          <div class="step__body">
+            <h3 class="step__name">SURVEY</h3>
+            <p>A brief, a call, or just a photo of something you liked — I turn whatever
+              you have into a working spec within a day. You always know what's being
+              built before it's built.</p>
+          </div>
+          <span class="step__tag mono" aria-hidden="true">INPUT: ANYTHING</span>
+        </li>
+        <li class="step">
+          <span class="step__num" aria-hidden="true">02</span>
+          <div class="step__body">
+            <h3 class="step__name">DRAFT</h3>
+            <p>I pair with AI the way a drafting office pairs juniors with a chief
+              architect: it produces volume, I hold the line on quality. Ten iterations
+              before lunch — a traditional builder does one.</p>
+          </div>
+          <span class="step__tag mono" aria-hidden="true">RATIO: 10×</span>
+        </li>
+        <li class="step">
+          <span class="step__num" aria-hidden="true">03</span>
+          <div class="step__body">
+            <h3 class="step__name">SHIP</h3>
+            <p>Custom code, no template debt. Performance budgets, real 3D where it earns
+              its place, and revisions measured in hours — because nothing is buried
+              under someone else's platform.</p>
+          </div>
+          <span class="step__tag mono" aria-hidden="true">OUTPUT: PRODUCTION</span>
+        </li>
+      </ol>
+    </section>
+
+    <!-- SHT 05 · BILL OF MATERIALS -->
+    <section class="sheet spec" id="spec" data-sheet="SHT 05 / 06">
+      <div class="sheet__head">
+        <p class="label mono">SHT 05 · BILL OF MATERIALS</p>
+        <h2 class="spec__title">THE TOOLBOX.</h2>
+      </div>
+      <div class="spec__table mono">
+        <div class="spec__row"><span class="spec__key">WEB / 3D</span><span class="spec__val">JavaScript · Three.js / WebGL · GSAP · React</span></div>
+        <div class="spec__row"><span class="spec__key">MOBILE</span><span class="spec__val">Flutter &amp; Dart — self-taught, two apps deep</span></div>
+        <div class="spec__row"><span class="spec__key">BACKEND</span><span class="spec__val">C# · ASP.NET Core · MySQL</span></div>
+        <div class="spec__row"><span class="spec__key">WHEN ASKED</span><span class="spec__val">WordPress &amp; page builders — fluently, under protest</span></div>
+        <div class="spec__row"><span class="spec__key">LANGUAGES</span><span class="spec__val">Romanian native · English professional</span></div>
+        <div class="spec__row spec__row--now"><span class="spec__key">NOW DRAFTING</span><span class="spec__val">PLAYERHUB — sports-field booking platform · playerhub.ro</span></div>
+      </div>
+    </section>
+
+    <!-- SHT 06 · COMMISSION -->
+    <section class="sheet contact" id="contact" data-sheet="SHT 06 / 06">
+      <div class="contact__grid">
+        <div class="contact__main">
+          <p class="label mono">SHT 06 · COMMISSION</p>
+          <h2 class="contact__title"><span class="contact__word">LET'S</span><br/><span class="contact__word">BUILD<em class="hero__accent">.</em></span></h2>
+          <a class="contact__btn mono" id="magnetBtn" href="mailto:ghimpuiosif@gmail.com?subject=Commission%20—%20via%20your%20site" data-hover>
+            <span class="contact__btn-face">START A PROJECT&nbsp;↗</span>
+          </a>
+          <ul class="contact__list mono">
+            <li><span class="dim">MAIL</span><a href="mailto:ghimpuiosif@gmail.com" data-hover>ghimpuiosif@gmail.com</a></li>
+            <li><span class="dim">TEL</span><a href="tel:+40751439307" data-hover>+40 751 439 307</a></li>
+            <li><span class="dim">FREELANCE</span><span>Upwork — Ghimpu Iosif</span></li>
+            <li><span class="dim">BASE</span><span>Galați, RO — ships worldwide</span></li>
+          </ul>
+        </div>
+        <figure class="contact__plate">
+          <div class="plate__tape plate__tape--l" aria-hidden="true"></div>
+          <div class="plate__tape plate__tape--r" aria-hidden="true"></div>
+          <img src="/poza.png" alt="Iosif Ghimpu, portrait" class="plate__img" />
+          <figcaption class="plate__cap mono">THE DEVELOPER · 1:1 SCALE</figcaption>
+          <div class="plate__stamp mono" id="plateStamp">APPROVED</div>
+        </figure>
+      </div>
+
+      <footer class="titleblock mono" aria-label="Drawing title block">
+        <div class="tb__cell"><span class="tb__k">PROJECT</span><span>PERSONAL SITE — WORKING DRAWINGS</span></div>
+        <div class="tb__cell"><span class="tb__k">DRAWN BY</span><span>G.I.N.</span></div>
+        <div class="tb__cell"><span class="tb__k">CHECKED BY</span><span>YOU, JUST NOW</span></div>
+        <div class="tb__cell"><span class="tb__k">SCALE</span><span>1:1</span></div>
+        <div class="tb__cell"><span class="tb__k">DATE</span><span>2026</span></div>
+        <div class="tb__cell"><span class="tb__k">REV</span><span>A</span></div>
+        <div class="tb__cell"><span class="tb__k">SHEET</span><span>06 OF 06</span></div>
+      </footer>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
